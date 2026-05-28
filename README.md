@@ -20,7 +20,7 @@ Systems Engineering Student | Backend & AI Enthusiast
 - 📚 Studying algorithms, programming paradigms and calculus
 - 🎯 Goal: become a professional software developer
 
-<br><br><br><br><br><br><br>
+<br><br><br><br><br>
 
 ---
 
