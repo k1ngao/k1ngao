@@ -15,7 +15,7 @@ Systems Engineering Student | Backend & AI Enthusiast
 - 🎓 Systems Engineering student
 - 💻 Focused on Backend Development
 - 🤖 Interested in Artificial Intelligence and software architecture
-- 🌱 Currently learning Laravel, PHP and MySQL
+- 🌱 Currently learning Laravel, javascript and MySQL
 - 🛠 Building projects to improve my development skills
 - 📚 Studying algorithms, programming paradigms and calculus
 - 🎯 Goal: become a professional software developer
