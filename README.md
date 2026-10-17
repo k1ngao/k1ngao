@@ -57,5 +57,5 @@ Systems Engineering Student | Backend & AI Enthusiast
 
 ### ⚙️ GitHub stats
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=k1ngao&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=agustinrgomezz&theme=tokyonight&hide_border=true" />
 </p>
